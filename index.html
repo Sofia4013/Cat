@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(159, 206, 218);
+            min-height: 100vh;
+        }
+        header {
+            background-color: rgb(13, 103, 155);
+            color: rgb(176, 42, 176);
+            padding: 20px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 2000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav a {
+            color: rgb(196, 214, 255);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: rgb(255, 203, 60);
+        }
+        main {
+            flex: 1;
+            padding: 120px 100px 20px;
+            text-align: center;
+         }
+         table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: rgb(219, 193, 108);
+         }
+         table, th, td {
+            border: 2px solid rgb(41, 83, 102);
+         }
+         th, td {
+            padding: 10px 20px;
+         }
+         h1 {
+            color:rgb(218, 165, 95);
+         }
+         p {
+            color:rgb(220, 152, 64);
+         }
+         h2 {
+            text-align: center;
+         }
+         img {
+            display: block;
+            margin: 0 auto;
+            width: 470px;
+            height: 490px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+         }
+         img:hover {
+            transform: scale(1.05);
+         }
+         .image-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap:wrap;
+            margin-top: 20px;
+         }
+         .image-row img {
+            width: 400px;
+            height: 400px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+         }
+         .image-row img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 14px rgb(5, 60, 50);
+         }
+         footer {
+            background-color: rgb(73, 115, 25);
+            color: #cfcfcf;
+            padding: 10px;
+            font-size: 14px;
+         }
+         .footer-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: left;
+         }
+         .footer-column {
+            margin: 10px;
+         }
+         .footer-column img {
+            margin: 5px;
+            border-radius: 8px;
+         }
+         .hero-image {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            overflow: hidden;
+            margin-top: 25px;
+         }
+         .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(85%);
+         }
+         .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgb(224, 201, 229);
+            text-shadow: 2px 2px 6px rgba(154, 6, 184);
+            text-align: center;
+            font-size: 28px;
+            background: rgba(238, 232, 232, 0.262);
+            padding: 10px 20px;
+            border-radius: 10px;
+         }
+    </style>
+</head>
+<body id="top">
+    <header>
+        <div class="header-container">
+        <h1>Фелікс</h1>
+        <nav>
+            <a href="#top" title="Головна">Головна</a>
+            <a href="animal.html" title="про сайт">про сайт</a>
+            <a href="#contact" title="контакти">контакти</a>
+        </nav>
+        </div>
+    </header>
+    <main>
+
+        <div class="hero-image">
+            <img src="фон з котами.jpg" alt="фон Пушин">
+            <div class="hero-text">
+                <h2>Ласкаво просимо в світі Фелікса</h2>
+            </div>
+        </div><br>
+
+        <h2>характеристика тваринки</h2>
+        <table>
+            <tr>
+                <th>Тип</th>
+                <td>тварина</td>
+            </tr>
+           <tr>
+                <th>стать</th>
+                <td>чоловіча</td>
+               <tr>
+                <th>Дата народження</th>
+                <td>19 березня 2022</td>
+                <tr>
+                <th>характер</th>
+                <td>грайливий, помірно добрий</td>
+                <tr>
+                <th>Друзі</th>
+                <td>Кеша, Сара, рибки</td>
+                <tr>
+                <th>Колір</th>
+                <td>сірий</td>
+                <tr>
+                <th>колір очей</th>
+                <td>жовтий</td>
+            </tr>
+            </tr>
+            </tr>
+            </tr>
+            </tr>
+        </tr>
+         </table>
+
+         <h3>фото тваринки</h3>
+
+         <div class="image-row">
+            <img src="cat.jpg" alt="">
+            <img src="cat1.jpg" alt="">
+            <img src="cat2.jpg" alt="">
+         </div>
+         
+         <h1>Про тварину</h1>
+         <p style="color: rgb(157, 102, 196);">Фелікс - сірий кіт з жовтими очима. Він грайливий, іноді добрий. Фелікс дуже люить їсти огірки, 
+            картоплю звичайну, пюре. Його улюблені іграшки це мишки сірого кольору, м'ячик. Він любить іграшки які
+            пищать або видають звуки. Також в нього є друзі, дві папуги Кеша та Сара, рибки два соми, один великий
+            інший менший. 
+         </p>
+
+    </main>
+    <footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>контакти</h3>
+                <p> Україна, Кропивницький</p>
+                <p> +380 ** *** ** **</p>
+                <p> Feliks19@gmail.com</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>про сайт</h3>
+                <p>Джерело: real life</p>
+                <p>Автор: Софія</p>
+
+            </div>
+        </div>
+        
+    </footer>
+</body>
+</html>
